@@ -1,0 +1,422 @@
+{
+  "vertices": [
+    "00-B0",
+    "00-B1",
+    "00-B2",
+    "00-B3",
+    "00-T0",
+    "00-T1",
+    "00-T2",
+    "00-T3",
+    "01-B0",
+    "01-B1",
+    "01-B2",
+    "01-B3",
+    "01-T0",
+    "01-T1",
+    "01-T2",
+    "01-T3",
+    "10-B0",
+    "10-B1",
+    "10-B2",
+    "10-B3",
+    "10-T0",
+    "10-T1",
+    "10-T2",
+    "10-T3",
+    "11-B0",
+    "11-B1",
+    "11-B2",
+    "11-B3",
+    "11-T0",
+    "11-T1",
+    "11-T2",
+    "11-T3"
+  ],
+  "edges": [
+    {
+      "u": "00-B0",
+      "v": "00-B1",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-B0",
+      "v": "00-B3",
+      "color": 0,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-B0",
+      "v": "00-T0",
+      "color": 2,
+      "type": "vertical"
+    },
+    {
+      "u": "00-B0",
+      "v": "10-B0",
+      "color": 3,
+      "type": "connector"
+    },
+    {
+      "u": "00-B1",
+      "v": "00-B2",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-B1",
+      "v": "00-T1",
+      "color": 3,
+      "type": "vertical"
+    },
+    {
+      "u": "00-B1",
+      "v": "01-B1",
+      "color": 0,
+      "type": "connector"
+    },
+    {
+      "u": "00-B2",
+      "v": "00-B3",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-B2",
+      "v": "00-T2",
+      "color": 0,
+      "type": "vertical"
+    },
+    {
+      "u": "00-B2",
+      "v": "10-B2",
+      "color": 1,
+      "type": "connector"
+    },
+    {
+      "u": "00-B3",
+      "v": "00-T3",
+      "color": 1,
+      "type": "vertical"
+    },
+    {
+      "u": "00-B3",
+      "v": "01-B3",
+      "color": 2,
+      "type": "connector"
+    },
+    {
+      "u": "00-T0",
+      "v": "00-T1",
+      "color": 0,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-T0",
+      "v": "00-T3",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-T0",
+      "v": "10-T0",
+      "color": 1,
+      "type": "connector"
+    },
+    {
+      "u": "00-T1",
+      "v": "00-T2",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-T1",
+      "v": "01-T1",
+      "color": 2,
+      "type": "connector"
+    },
+    {
+      "u": "00-T2",
+      "v": "00-T3",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "00-T2",
+      "v": "10-T2",
+      "color": 3,
+      "type": "connector"
+    },
+    {
+      "u": "00-T3",
+      "v": "01-T3",
+      "color": 0,
+      "type": "connector"
+    },
+    {
+      "u": "01-B0",
+      "v": "01-B1",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-B0",
+      "v": "01-B3",
+      "color": 0,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-B0",
+      "v": "01-T0",
+      "color": 2,
+      "type": "vertical"
+    },
+    {
+      "u": "01-B0",
+      "v": "11-B0",
+      "color": 1,
+      "type": "connector"
+    },
+    {
+      "u": "01-B1",
+      "v": "01-B2",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-B1",
+      "v": "01-T1",
+      "color": 1,
+      "type": "vertical"
+    },
+    {
+      "u": "01-B2",
+      "v": "01-B3",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-B2",
+      "v": "01-T2",
+      "color": 0,
+      "type": "vertical"
+    },
+    {
+      "u": "01-B2",
+      "v": "11-B2",
+      "color": 3,
+      "type": "connector"
+    },
+    {
+      "u": "01-B3",
+      "v": "01-T3",
+      "color": 3,
+      "type": "vertical"
+    },
+    {
+      "u": "01-T0",
+      "v": "01-T1",
+      "color": 0,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-T0",
+      "v": "01-T3",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-T0",
+      "v": "11-T0",
+      "color": 3,
+      "type": "connector"
+    },
+    {
+      "u": "01-T1",
+      "v": "01-T2",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-T2",
+      "v": "01-T3",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "01-T2",
+      "v": "11-T2",
+      "color": 1,
+      "type": "connector"
+    },
+    {
+      "u": "10-B0",
+      "v": "10-B1",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-B0",
+      "v": "10-B3",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-B0",
+      "v": "10-T0",
+      "color": 0,
+      "type": "vertical"
+    },
+    {
+      "u": "10-B1",
+      "v": "10-B2",
+      "color": 0,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-B1",
+      "v": "10-T1",
+      "color": 3,
+      "type": "vertical"
+    },
+    {
+      "u": "10-B1",
+      "v": "11-B1",
+      "color": 2,
+      "type": "connector"
+    },
+    {
+      "u": "10-B2",
+      "v": "10-B3",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-B2",
+      "v": "10-T2",
+      "color": 2,
+      "type": "vertical"
+    },
+    {
+      "u": "10-B3",
+      "v": "10-T3",
+      "color": 1,
+      "type": "vertical"
+    },
+    {
+      "u": "10-B3",
+      "v": "11-B3",
+      "color": 0,
+      "type": "connector"
+    },
+    {
+      "u": "10-T0",
+      "v": "10-T1",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-T0",
+      "v": "10-T3",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-T1",
+      "v": "10-T2",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-T1",
+      "v": "11-T1",
+      "color": 0,
+      "type": "connector"
+    },
+    {
+      "u": "10-T2",
+      "v": "10-T3",
+      "color": 0,
+      "type": "horizontal"
+    },
+    {
+      "u": "10-T3",
+      "v": "11-T3",
+      "color": 2,
+      "type": "connector"
+    },
+    {
+      "u": "11-B0",
+      "v": "11-B1",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "11-B0",
+      "v": "11-B3",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "11-B0",
+      "v": "11-T0",
+      "color": 0,
+      "type": "vertical"
+    },
+    {
+      "u": "11-B1",
+      "v": "11-B2",
+      "color": 0,
+      "type": "horizontal"
+    },
+    {
+      "u": "11-B1",
+      "v": "11-T1",
+      "color": 1,
+      "type": "vertical"
+    },
+    {
+      "u": "11-B2",
+      "v": "11-B3",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "11-B2",
+      "v": "11-T2",
+      "color": 2,
+      "type": "vertical"
+    },
+    {
+      "u": "11-B3",
+      "v": "11-T3",
+      "color": 3,
+      "type": "vertical"
+    },
+    {
+      "u": "11-T0",
+      "v": "11-T1",
+      "color": 2,
+      "type": "horizontal"
+    },
+    {
+      "u": "11-T0",
+      "v": "11-T3",
+      "color": 1,
+      "type": "horizontal"
+    },
+    {
+      "u": "11-T1",
+      "v": "11-T2",
+      "color": 3,
+      "type": "horizontal"
+    },
+    {
+      "u": "11-T2",
+      "v": "11-T3",
+      "color": 0,
+      "type": "horizontal"
+    }
+  ]
+}
